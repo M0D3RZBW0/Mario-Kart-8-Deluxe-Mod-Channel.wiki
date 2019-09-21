@@ -1,1 +1,1 @@
-# **Disclaimer* This page is made by Brennan Osborne but not all mods on this Repo are his.**
+Disclaimer* This page is made by Brennan Osborne but not all mods on this Repo are his.
